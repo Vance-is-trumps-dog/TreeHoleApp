@@ -1,0 +1,29 @@
+# Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 环境变量与密钥
+.env
+.venv
+env/
+venv/
+
+# 临时文件与音频缓存
+assets/*.wav
+assets/*.mp3
+!assets/fire.mp3
+!assets/rain.mp3
+!assets/forest.mp3
+!assets/wave.mp3
+!assets/stream.mp3
+temp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Gradio 临时文件
+.gradio/
+flagged/
